@@ -6,7 +6,7 @@ description: "A Claude skill that builds real Excel spreadsheets in GridCraft wi
 image: "/images/skills/gridcraft-ep01/cover.jpg"
 tags: ["GridCraft", "Spreadsheet", "Prompt", "YouTube"]
 category: "Claude Skill"
-download: "/skills/gridcraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/gridcraft.zip"
 ---
 
 ## What it does

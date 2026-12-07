@@ -6,7 +6,7 @@ description: "A Claude skill that develops and organizes photos in LightCraft wi
 image: "/images/skills/lightcraft-ep07/cover.jpg"
 tags: ["LightCraft", "Photo", "Lightroom", "Prompt", "YouTube"]
 category: "Claude Skill"
-download: "/skills/lightcraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/lightcraft.zip"
 ---
 
 ## What it does

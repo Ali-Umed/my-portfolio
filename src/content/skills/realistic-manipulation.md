@@ -6,7 +6,7 @@ description: "A Claude skill that makes cinematic photo manipulations that look 
 image: "/images/skills/dont-be-afraid/1.jpg"
 tags: ["PhotoCraft", "Photo manipulation", "Prompt"]
 category: "Claude Skill"
-download: "/skills/realistic-manipulation.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/realistic-manipulation.zip"
 ---
 
 ## What it does

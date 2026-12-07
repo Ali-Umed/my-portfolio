@@ -6,7 +6,7 @@ description: "A Claude skill that draws real CAD drawings in CADCraft with code.
 image: "/images/skills/cadcraft-ep02/cover.jpg"
 tags: ["CADCraft", "CAD", "Prompt", "YouTube"]
 category: "Claude Skill"
-download: "/skills/cadcraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/cadcraft.zip"
 ---
 
 ## What it does

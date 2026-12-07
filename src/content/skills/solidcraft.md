@@ -6,7 +6,7 @@ description: "A Claude skill that builds parametric 3D models in SolidCraft with
 image: "/images/skills/solidcraft-ep04/cover.jpg"
 tags: ["SolidCraft", "3D", "CAD", "Prompt", "YouTube"]
 category: "Claude Skill"
-download: "/skills/solidcraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/solidcraft.zip"
 ---
 
 ## What it does

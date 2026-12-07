@@ -6,7 +6,7 @@ description: "A Claude skill that builds 2D animated videos in AniCraft with cod
 image: "/images/skills/quran-speeds/1.jpg"
 tags: ["AniCraft", "Animation", "Prompt"]
 category: "Claude Skill"
-download: "/skills/anicraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/anicraft.zip"
 ---
 
 ## What it does

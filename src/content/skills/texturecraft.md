@@ -6,7 +6,7 @@ description: "A Claude skill that textures 3D models in TextureCraft with code. 
 image: "/images/skills/texturecraft-ep06/cover.jpg"
 tags: ["TextureCraft", "3D", "Texturing", "Prompt", "YouTube"]
 category: "Claude Skill"
-download: "/skills/texturecraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/texturecraft.zip"
 ---
 
 ## What it does

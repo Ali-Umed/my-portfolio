@@ -6,7 +6,7 @@ description: "A Claude skill that makes real vector art in VectorCraft with code
 image: "/images/skills/vectorcraft-ep03/cover.jpg"
 tags: ["VectorCraft", "Logo", "Prompt", "YouTube"]
 category: "Claude Skill"
-download: "/skills/vectorcraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/vectorcraft.zip"
 ---
 
 ## What it does

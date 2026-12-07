@@ -6,7 +6,7 @@ description: "A Claude skill that builds procedural PBR materials in MaterialCra
 image: "/images/skills/materialcraft-ep05/cover.jpg"
 tags: ["MaterialCraft", "Materials", "3D", "Prompt", "YouTube"]
 category: "Claude Skill"
-download: "/skills/materialcraft.zip"
+download: "https://github.com/Ali-Umed/my-portfolio/releases/download/skills/materialcraft.zip"
 ---
 
 ## What it does
