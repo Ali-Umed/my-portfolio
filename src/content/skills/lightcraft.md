@@ -27,7 +27,7 @@ video shows the real Claude session, start to finish.
   <iframe class="w-full h-full rounded-xl" src="https://www.youtube-nocookie.com/embed/Tw1iLZq5ou8" title="Episode 7: LightCraft" loading="lazy" allowfullscreen></iframe>
 </div>
 
-[Watch on YouTube](https://youtu.be/Tw1iLZq5ou8) · [Episode 6](https://youtu.be/_PcE42gnBzQ) · [Episode 5](https://youtu.be/k2PaWwfpDEk) · [Episode 4](https://youtu.be/NJ0bcjItuYA) · [Series trailer](https://youtu.be/re2fNLxR4pA)
+[Watch on YouTube](https://youtu.be/Tw1iLZq5ou8) · [The Short](https://youtube.com/shorts/91OL4UWr0M4) · [Episode 6](https://youtu.be/_PcE42gnBzQ) · [Episode 5](https://youtu.be/k2PaWwfpDEk) · [Episode 4](https://youtu.be/NJ0bcjItuYA) · [Series trailer](https://youtu.be/re2fNLxR4pA)
 
 ## The prompt
 
