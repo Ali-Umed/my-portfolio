@@ -20,8 +20,9 @@ big rounded shapes, and **one** strong colour for the one thing that matters on 
 
 ## Without and with the skill
 
-The same three designs, made without the skill (left) and with it (right). Everything on the left is what the
-skill removes: glows, drop shadows, neon borders, gradients, dark text on coloured buttons, five colours fighting,
+The same three designs, made without the skill (left) and with it (right). Both sides have exactly the same
+words, numbers and buttons: the skill does not add or remove anything, it only makes the same thing look designed.
+Everything on the left is what the skill removes: glows, drop shadows, neon borders, gradients, dark text on coloured buttons, five colours fighting,
 coloured text, boxes the same colour as their card, ALL CAPS and emoji.
 
 <img src="/images/skills/my-design-style/before-after-app.jpg" alt="An app screen without and with the skill" loading="lazy" class="rounded-xl w-full not-prose" />
