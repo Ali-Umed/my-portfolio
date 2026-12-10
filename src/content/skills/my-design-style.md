@@ -18,6 +18,18 @@ generic, and it makes every screen shout at once.
 This skill teaches Claude my design taste instead: **bold, flat and human-made**. Solid colours, heavy plain type,
 big rounded shapes, and **one** strong colour for the one thing that matters on each screen.
 
+## Without and with the skill
+
+The same three designs, made without the skill (left) and with it (right). Everything on the left is what the
+skill removes: glows, drop shadows, neon borders, gradients, dark text on coloured buttons, five colours fighting,
+coloured text, boxes the same colour as their card, ALL CAPS and emoji.
+
+<img src="/images/skills/my-design-style/before-after-app.jpg" alt="An app screen without and with the skill" loading="lazy" class="rounded-xl w-full not-prose" />
+
+<img src="/images/skills/my-design-style/before-after-poster.jpg" alt="A poster without and with the skill" loading="lazy" class="rounded-xl w-full not-prose" />
+
+<img src="/images/skills/my-design-style/before-after-slide.jpg" alt="A slide without and with the skill" loading="lazy" class="rounded-xl w-full not-prose" />
+
 <img src="/images/skills/my-design-style/slop-vs-bold.jpg" alt="What the skill removes and what it keeps" loading="lazy" class="rounded-xl w-full not-prose" />
 
 ## Why it is useful
@@ -38,17 +50,17 @@ So anyone can use it, for any brand.
 | Cards | One solid step away from the page | Same as the page |
 | Photos and products | Their own real colours | — |
 
-**3. Rules that came from real mistakes.** Every rule in it is something I had to correct by hand while making my
-series "One car, 17 apps", where Claude builds a hypercar with 17 apps:
+**3. Rules that came from real mistakes.** Every rule in it is something I had to correct by hand in my own
+projects (app screens, posters, slides, thumbnails and videos):
 
-- **White text on coloured and black buttons, always.** Claude once put dark text on orange buttons in the app
+- **White text on coloured and black buttons, always.** Claude once put dark text on coloured buttons in an app
   design. Now it can't happen: the label gets its own white colour in every theme.
 - **The action colour on one or two things only.** When everything is orange, nothing stands out.
 - **No coloured text, no pale washes, no see-through colour.** Solid colours only.
 - **A box never has the same colour as what it sits on.** This is the most common AI mistake in dark mode.
 - **Old logos never come back** after a rebrand.
 
-**4. Every kind of project.** Not only websites and Figma-style screens. The same rules work for mobile apps,
+**4. Every kind of project.** Not only websites and app screens. The same rules work for mobile apps,
 games, dashboards, posters, slides, documents, spreadsheets, PDFs, social posts, YouTube thumbnails, video titles
 and end screens.
 
@@ -75,5 +87,5 @@ If you don't say a colour, Claude asks you, or suggests two or three palettes fo
 
 **Claude apps:** upload the zip under Settings → Capabilities → Skills.
 
-It works well with my app-specific skills on this page (FigCraft, DesignCraft, DeckCraft and the others): they make
-the file, and this skill makes it look designed by a person.
+It works well with the other skills on this page: they make the file, and this skill makes it look designed by a
+person.
